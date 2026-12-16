@@ -1,0 +1,82 @@
+#glc-wp-root {
+  --glc-ink: #171717;
+  --glc-muted: #77736d;
+  --glc-paper: #f7f5f0;
+  --glc-white: #fff;
+  --glc-gold: #b38a4a;
+  --glc-line: #e8e4dc;
+  --glc-danger: #a63d40;
+  color: var(--glc-ink);
+  background: var(--glc-paper);
+  font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  min-height: 60vh;
+  box-sizing: border-box;
+}
+#glc-wp-root *, #glc-wp-root *::before, #glc-wp-root *::after { box-sizing: inherit; }
+#glc-wp-root button, #glc-wp-root input, #glc-wp-root select, #glc-wp-root textarea { font: inherit; }
+#glc-wp-root button { cursor: pointer; }
+#glc-wp-root img { display: block; max-width: 100%; }
+#glc-wp-root .glc-shell { max-width: 1280px; margin: 0 auto; padding: 28px clamp(16px, 4vw, 52px); }
+#glc-wp-root .glc-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--glc-line); padding: 8px 0 22px; }
+#glc-wp-root .glc-brand { color: inherit; text-decoration: none; font: 700 20px/1.1 Georgia, serif; letter-spacing: .08em; }
+#glc-wp-root .glc-brand small { display: block; color: var(--glc-gold); font: 600 10px/1.5 sans-serif; letter-spacing: .2em; text-transform: uppercase; }
+#glc-wp-root .glc-actions, #glc-wp-root .glc-inline, #glc-wp-root .glc-tabs { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+#glc-wp-root .glc-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid var(--glc-ink); background: var(--glc-ink); color: #fff; padding: 11px 16px; border-radius: 2px; font-weight: 650; text-decoration: none; }
+#glc-wp-root .glc-button:hover { background: var(--glc-gold); border-color: var(--glc-gold); color: #fff; }
+#glc-wp-root .glc-button.secondary { color: var(--glc-ink); background: transparent; border-color: var(--glc-line); }
+#glc-wp-root .glc-button.small { padding: 7px 10px; font-size: 13px; }
+#glc-wp-root .glc-button.danger { background: var(--glc-danger); border-color: var(--glc-danger); }
+#glc-wp-root .glc-hero { padding: clamp(35px, 7vw, 86px) 0 35px; max-width: 760px; }
+#glc-wp-root .glc-kicker { color: var(--glc-gold); font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+#glc-wp-root h1, #glc-wp-root h2, #glc-wp-root h3, #glc-wp-root p { margin-top: 0; }
+#glc-wp-root .glc-hero h1 { margin: 12px 0; font: 500 clamp(38px, 6vw, 72px)/1.02 Georgia, serif; letter-spacing: -.035em; }
+#glc-wp-root .glc-muted { color: var(--glc-muted); }
+#glc-wp-root .glc-toolbar { display: flex; justify-content: space-between; gap: 16px; margin: 28px 0 20px; flex-wrap: wrap; }
+#glc-wp-root .glc-search { min-width: min(100%, 260px); }
+#glc-wp-root .glc-input, #glc-wp-root .glc-select, #glc-wp-root .glc-textarea { width: 100%; border: 1px solid var(--glc-line); background: #fff; color: var(--glc-ink); padding: 11px 12px; border-radius: 2px; }
+#glc-wp-root .glc-label { display: block; margin: 0 0 6px; font-size: 12px; font-weight: 700; }
+#glc-wp-root .glc-categories { display: flex; gap: 8px; overflow-x: auto; margin: 12px 0 24px; }
+#glc-wp-root .glc-chip { white-space: nowrap; border: 1px solid var(--glc-line); background: transparent; padding: 8px 12px; color: var(--glc-muted); }
+#glc-wp-root .glc-chip.active { color: #fff; background: var(--glc-ink); border-color: var(--glc-ink); }
+#glc-wp-root .glc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 16px; }
+#glc-wp-root .glc-card { min-width: 0; background: var(--glc-white); border: 1px solid var(--glc-line); }
+#glc-wp-root .glc-card-image { position: relative; aspect-ratio: 4/4.7; background: #ece9e2; overflow: hidden; }
+#glc-wp-root .glc-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+#glc-wp-root .glc-card:hover .glc-card-image img { transform: scale(1.035); }
+#glc-wp-root .glc-badge { position: absolute; top: 10px; left: 10px; background: #fff; padding: 5px 8px; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+#glc-wp-root .glc-card-body { padding: 14px; }
+#glc-wp-root .glc-card h3 { font: 600 17px/1.35 Georgia, serif; margin-bottom: 6px; }
+#glc-wp-root .glc-price { font-weight: 700; }
+#glc-wp-root .glc-product-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+#glc-wp-root .glc-product-controls .glc-button { grid-column: 1/-1; }
+#glc-wp-root .glc-cart-row { display: grid; grid-template-columns: 60px 1fr auto; gap: 12px; border-bottom: 1px solid var(--glc-line); padding: 14px 0; }
+#glc-wp-root .glc-cart-row img { width: 60px; height: 72px; object-fit: cover; }
+#glc-wp-root .glc-cart-drawer { position: fixed; z-index: 99999; top: 0; right: 0; width: min(480px, 100vw); height: 100vh; padding: 24px; background: #fff; box-shadow: -10px 0 45px #0002; overflow-y: auto; }
+#glc-wp-root .glc-overlay { position: fixed; z-index: 99998; inset: 0; background: #17171770; }
+#glc-wp-root .glc-cart-summary { border-top: 1px solid var(--glc-line); margin-top: 18px; padding-top: 18px; }
+#glc-wp-root .glc-modal { position: fixed; z-index: 100000; inset: 0; display: grid; place-items: center; padding: 16px; background: #17171780; overflow-y: auto; }
+#glc-wp-root .glc-modal-card { width: min(680px, 100%); max-height: 94vh; overflow-y: auto; background: #fff; padding: clamp(20px, 4vw, 34px); }
+#glc-wp-root .glc-modal-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+#glc-wp-root .glc-close { border: 0; background: transparent; font-size: 26px; line-height: 1; }
+#glc-wp-root .glc-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+#glc-wp-root .glc-field.full { grid-column: 1/-1; }
+#glc-wp-root .glc-payment-option { display: flex; align-items: center; gap: 8px; border: 1px solid var(--glc-line); padding: 10px; }
+#glc-wp-root .glc-admin { background: #fff; border: 1px solid var(--glc-line); padding: 22px; }
+#glc-wp-root .glc-admin h1 { font: 500 clamp(28px, 4vw, 42px)/1.1 Georgia, serif; }
+#glc-wp-root .glc-tabs { border-bottom: 1px solid var(--glc-line); margin: 18px 0; }
+#glc-wp-root .glc-tab { border: 0; border-bottom: 2px solid transparent; background: transparent; padding: 12px 10px; color: var(--glc-muted); }
+#glc-wp-root .glc-tab.active { border-color: var(--glc-gold); color: var(--glc-ink); font-weight: 700; }
+#glc-wp-root .glc-stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 18px 0; }
+#glc-wp-root .glc-stat { border: 1px solid var(--glc-line); padding: 16px; background: var(--glc-paper); }
+#glc-wp-root .glc-stat strong { display: block; margin-top: 7px; font: 600 23px/1.2 Georgia, serif; }
+#glc-wp-root .glc-table-wrap { overflow-x: auto; }
+#glc-wp-root .glc-table { width: 100%; border-collapse: collapse; min-width: 620px; text-align: left; }
+#glc-wp-root .glc-table th, #glc-wp-root .glc-table td { border-bottom: 1px solid var(--glc-line); padding: 11px 9px; vertical-align: middle; }
+#glc-wp-root .glc-table th { color: var(--glc-muted); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
+#glc-wp-root .glc-alert { padding: 12px 14px; margin: 10px 0; background: #f8edda; color: #6b4d19; }
+#glc-wp-root .glc-alert.error { background: #f8e6e5; color: #812a2e; }
+#glc-wp-root .glc-alert.success { background: #e7f2e9; color: #285d35; }
+#glc-wp-root .glc-loading { padding: 50px 12px; text-align: center; color: var(--glc-muted); }
+#glc-wp-root .glc-footer { border-top: 1px solid var(--glc-line); margin-top: 42px; padding: 22px 0; color: var(--glc-muted); font-size: 12px; }
+@media (max-width: 900px) { #glc-wp-root .glc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } #glc-wp-root .glc-stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { #glc-wp-root .glc-shell { padding: 18px 14px; } #glc-wp-root .glc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } #glc-wp-root .glc-card-body { padding: 10px; } #glc-wp-root .glc-card h3 { font-size: 15px; } #glc-wp-root .glc-product-controls { grid-template-columns: 1fr; } #glc-wp-root .glc-form-grid { grid-template-columns: 1fr; } #glc-wp-root .glc-field.full { grid-column: auto; } #glc-wp-root .glc-stat { padding: 12px; } #glc-wp-root .glc-stat strong { font-size: 18px; } }

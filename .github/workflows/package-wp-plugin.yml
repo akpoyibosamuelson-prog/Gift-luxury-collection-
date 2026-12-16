@@ -1,0 +1,30 @@
+name: Package WordPress plugin
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'gift-luxury-collection-v*'
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Verify PHP and JavaScript syntax
+        run: |
+          php -l gift-luxury-collection-wp-plugin/gift-luxury-collection.php
+          php -l gift-luxury-collection-wp-plugin/includes/class-glc-rest-api.php
+          node --check gift-luxury-collection-wp-plugin/assets/js/glc-store.js
+      - name: Create plugin archive
+        run: |
+          zip -r gift-luxury-collection-wp-plugin.zip gift-luxury-collection-wp-plugin
+      - name: Upload plugin archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: gift-luxury-collection-wp-plugin
+          path: gift-luxury-collection-wp-plugin.zip
